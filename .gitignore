@@ -1,0 +1,27 @@
+# Compiled binary
+main
+
+# Object files
+*.o
+*.obj
+
+# Dependency files
+*.d
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Debug / profiling artifacts
+*.dSYM/
+*.su
+gmon.out
+valgrind.log
