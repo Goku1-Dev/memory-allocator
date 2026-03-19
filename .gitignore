@@ -1,0 +1,19 @@
+# Mac system file
+.DS_Store
+
+# Backup files
+*.save
+
+# Build output
+main
+*.out
+
+# Object files (future use)
+*.o
+
+# Logs
+*.log
+
+# Editor folders
+.vscode/
+.idea/
