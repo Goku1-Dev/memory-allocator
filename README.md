@@ -1,4 +1,4 @@
-# Memory Allocator & Garbage Collector in C
+# Memory Allocator & Garbage Collector
 
 A custom memory allocator built from scratch in C, featuring a first-fit allocation strategy, block splitting, forward and backward coalescing, and a mark-and-sweep garbage collector with deep recursive pointer tracing.
 
